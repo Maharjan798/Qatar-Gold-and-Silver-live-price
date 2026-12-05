@@ -1,0 +1,6 @@
+{
+  "name": "Qatar Gold Live",
+  "description": "Live precious metals tracker for Qatar and worldwide with real-time Gold and Silver spot prices across 65+ countries, multiple currencies, karats, purity tables, and global news coverage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
